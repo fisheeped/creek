@@ -1,3 +1,5 @@
+
+
 🤗https://huggingface.co/maheer/creek
 
 # 从零创建生成大模型
@@ -9,6 +11,7 @@
 ```shell
 python model_init/tokenization/train_eval_tokenizer.py
 ```
+需先修改脚本 `__main__` 中的 `data_path` 和 `model_root` 为本地路径。
 **init model** 
 ```shell
 python model_init/model_init.py
@@ -21,4 +24,3 @@ bash pretrain.sh
 ```shell
 bash sft.sh
 ```
-
